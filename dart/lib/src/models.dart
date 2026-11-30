@@ -56,18 +56,14 @@ class PremiumInfo {
 /// Response data for the Random User Generator API.
 
 class RandomusergeneratorData {
-  RandomusergeneratorData0? 0;
+  List<RandomusergeneratorDataItem> items;
 
-  RandomusergeneratorData({
-    this.0,
-  });
+  RandomusergeneratorData(this.items);
 
-  factory RandomusergeneratorData.fromJson(Map<String, dynamic> json) => RandomusergeneratorData(
-      0: json['0'] != null ? RandomusergeneratorData0.fromJson(json['0']) : null,
-    );
+  factory RandomusergeneratorData.fromJson(dynamic json) => RandomusergeneratorData((json as List).map((e0) => RandomusergeneratorDataItem.fromJson(e0 as Map<String, dynamic>)).toList());
 }
 
-class RandomusergeneratorData0 {
+class RandomusergeneratorDataItem {
   String? id;
   String? name;
   String? gender;
@@ -80,11 +76,11 @@ class RandomusergeneratorData0 {
   String? birthdate;
   num? age;
   String? nationality;
-  RandomusergeneratorData0Location? location;
-  RandomusergeneratorData0Login? login;
+  RandomusergeneratorDataItemLocation? location;
+  RandomusergeneratorDataItemLogin? login;
   String? avatar;
 
-  RandomusergeneratorData0({
+  RandomusergeneratorDataItem({
     this.id,
     this.name,
     this.gender,
@@ -102,7 +98,7 @@ class RandomusergeneratorData0 {
     this.avatar,
   });
 
-  factory RandomusergeneratorData0.fromJson(Map<String, dynamic> json) => RandomusergeneratorData0(
+  factory RandomusergeneratorDataItem.fromJson(Map<String, dynamic> json) => RandomusergeneratorDataItem(
       id: json['id'],
       name: json['name'],
       gender: json['gender'],
@@ -115,13 +111,13 @@ class RandomusergeneratorData0 {
       birthdate: json['birthdate'],
       age: json['age'],
       nationality: json['nationality'],
-      location: json['location'] != null ? RandomusergeneratorData0Location.fromJson(json['location']) : null,
-      login: json['login'] != null ? RandomusergeneratorData0Login.fromJson(json['login']) : null,
+      location: json['location'] != null ? RandomusergeneratorDataItemLocation.fromJson(json['location']) : null,
+      login: json['login'] != null ? RandomusergeneratorDataItemLogin.fromJson(json['login']) : null,
       avatar: json['avatar'],
     );
 }
 
-class RandomusergeneratorData0Location {
+class RandomusergeneratorDataItemLocation {
   String? street;
   String? city;
   String? state;
@@ -132,7 +128,7 @@ class RandomusergeneratorData0Location {
   num? longitude;
   String? timezone;
 
-  RandomusergeneratorData0Location({
+  RandomusergeneratorDataItemLocation({
     this.street,
     this.city,
     this.state,
@@ -144,7 +140,7 @@ class RandomusergeneratorData0Location {
     this.timezone,
   });
 
-  factory RandomusergeneratorData0Location.fromJson(Map<String, dynamic> json) => RandomusergeneratorData0Location(
+  factory RandomusergeneratorDataItemLocation.fromJson(Map<String, dynamic> json) => RandomusergeneratorDataItemLocation(
       street: json['street'],
       city: json['city'],
       state: json['state'],
@@ -157,20 +153,20 @@ class RandomusergeneratorData0Location {
     );
 }
 
-class RandomusergeneratorData0Login {
+class RandomusergeneratorDataItemLogin {
   String? salt;
   String? md5;
   String? sha1;
   String? sha256;
 
-  RandomusergeneratorData0Login({
+  RandomusergeneratorDataItemLogin({
     this.salt,
     this.md5,
     this.sha1,
     this.sha256,
   });
 
-  factory RandomusergeneratorData0Login.fromJson(Map<String, dynamic> json) => RandomusergeneratorData0Login(
+  factory RandomusergeneratorDataItemLogin.fromJson(Map<String, dynamic> json) => RandomusergeneratorDataItemLogin(
       salt: json['salt'],
       md5: json['md5'],
       sha1: json['sha1'],
