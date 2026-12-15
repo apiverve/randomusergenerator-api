@@ -29,7 +29,7 @@ namespace APIVerve.API.RandomUserGenerator
         public string Gender { get; set; }
 
         /// <summary>
-        /// ISO country code for localised names, phone numbers and addresses (e.g. DE, JP, BR). Defaults to US
+        /// ISO country code for localised names, phone numbers and addresses (e.g. DE, JP, BR, PH). Defaults to US
         /// </summary>
         [JsonProperty("nationality")]
         public string Nationality { get; set; }
