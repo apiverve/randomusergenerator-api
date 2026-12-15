@@ -52,7 +52,7 @@ final _formatPatterns = {
 /// * [count] - The number of users to generate [min: 1, max: 100]
 /// * [includeAvatar] - Include an AI-generated face avatar matching user's gender and age
 /// * [gender] - Only generate users of this gender
-/// * [nationality] - ISO country code for localised names, phone numbers and addresses (e.g. DE, JP, BR). Defaults to US
+/// * [nationality] - ISO country code for localised names, phone numbers and addresses (e.g. DE, JP, BR, PH). Defaults to US
 /// * [seed] - Any string; the same seed (with the same other parameters) returns the same users, for repeatable test data
 class RandomusergeneratorClient {
   final String apiKey;
